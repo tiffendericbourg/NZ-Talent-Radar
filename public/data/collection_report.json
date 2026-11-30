@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "discovery_queries": 6,
   "query_hits": [
-    1091,
+    1093,
     222,
     683,
-    327,
-    673,
-    347
+    333,
+    697,
+    365
   ],
   "failed_queries": [],
-  "discovered_wikidata_ids": 1112,
-  "fetched_wikidata_players": 1112,
+  "discovered_wikidata_ids": 1125,
+  "fetched_wikidata_players": 1125,
   "missing_wikidata_entities": 0,
-  "total_players": 1112,
-  "new_players": 1,
+  "total_players": 1125,
+  "new_players": 13,
   "manual_rows": 20,
-  "with_birth_date": 826,
+  "with_birth_date": 846,
   "with_position": 800,
-  "with_club": 211,
-  "women": 304,
-  "men": 808,
-  "under_23": 46,
-  "abroad_with_known_club": 86,
-  "potential_to_verify": 13
+  "with_club": 208,
+  "women": 307,
+  "men": 817,
+  "under_23": 52,
+  "abroad_with_known_club": 83,
+  "potential_to_verify": 24
 }
