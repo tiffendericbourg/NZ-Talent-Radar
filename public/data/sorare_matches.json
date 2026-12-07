@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "source": "Sorare football GraphQL",
-  "scanned": 150,
+  "scanned": 59,
   "lookup_version": "name-variants-v3",
-  "second_pass_remaining": 59,
+  "second_pass_remaining": 0,
   "batch_interrupted": false,
   "interruption_reason": null,
   "checked_so_far": 1125,
   "remaining": 0,
   "confirmed": 62,
   "already_matched": 0,
-  "needs_review": 1,
+  "needs_review": 0,
   "rejected": 4,
-  "not_found": 1058,
+  "not_found": 1059,
   "matches": [
     {
       "player_id": "wd:Q301037",
@@ -94,7 +94,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Adam Bell, full DOB 2004-02-12, same NZ player and career",
       "review_source": "https://sorare.com/football/players/adam-alexander-kanui-bell/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -137,7 +137,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Adam Mitchell, full DOB 1996-06-01, same NZ player and career",
       "review_source": "https://sorare.com/football/players/adam-thomas-mitchell/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -331,7 +331,7 @@
       "review_reason": "Sorare displays Alex Greive, DOB and Saint Mirren career match; slug adds Alexander",
       "review_source": "https://sorare.com/football/players/alexander-greive/history",
       "review_method": "manual_external_source_verification",
-      "reviewed_at": "2026-11-30"
+      "reviewed_at": "2026-12-07"
     },
     {
       "player_id": "wd:Q4717337",
@@ -383,7 +383,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Alexander Paulsen, same full birth date 2002-07-04, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/alexander-paulsen/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -645,7 +645,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Andre de Jong, same full birth date 1996-11-02, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/andre-ernest-de-jong/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -787,7 +787,7 @@
       "sorare_birth_date": "1996-04-18",
       "sorare_club": null,
       "verified_birth_date": "1996-04-18",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/football/players/angus-kilkolly/history",
       "review_method": "manual_external_source_verification",
       "review_reason": "Angus Kilkolly: Sorare direct history DOB 1996-04-18, NZ forward at Auckland City; correct missing Wikidata birthday"
@@ -1122,7 +1122,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Benjamin Old, same full birth date 2002-08-13, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/benjamin-craig-old/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -1145,7 +1145,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Benjamin Waine, same full birth date 2001-06-11, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/ben-waine/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -1358,7 +1358,7 @@
       "sorare_club": "Wellington Phoenix FC",
       "review_reason": "Full name and DOB match; Sorare career includes Charlotte FC then Wellington Phoenix",
       "review_source": "https://sorare.com/football/players/bill-tuiloma/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -1680,7 +1680,7 @@
       "review_reason": "Exact displayed name and DOB; Auckland City and NZ national-team histories agree",
       "review_source": "https://sorare.com/football/players/cameron-howieson/history",
       "review_method": "manual_external_source_verification",
-      "reviewed_at": "2026-11-30"
+      "reviewed_at": "2026-12-07"
     },
     {
       "player_id": "wd:Q5026284",
@@ -2031,7 +2031,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Clayton Lewis, same full birth date 1997-02-12, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/clayton-lewis/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -2843,7 +2843,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "1992-06-16",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/football/teams/auckland-city-auckland/team",
       "review_method": "manual_external_source_verification",
       "review_reason": "Dylan Manickum: Sorare Auckland City NZ forward aged 34, DOB 1992-06-16 confirmed by transfer and club records"
@@ -2938,7 +2938,7 @@
       "sorare_club": "Swansea City AFC",
       "review_reason": "Full name and DOB match; historical AC Horsens tenure listed in Sorare career",
       "review_source": "https://sorare.com/football/players/elijah-henry-just/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -3171,7 +3171,7 @@
       "sorare_club": "Stoke City FC",
       "review_reason": "Different DOB and national football association: Northern Ireland 2001 vs NZ 1991",
       "review_source": "https://www.irishfa.com/ifa-international/squads/northern-ireland-senior-men/ethan-galbraith",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "rejected_candidate_slug": "ethan-stuart-william-galbraith"
     },
@@ -3204,7 +3204,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "2005-01-19",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/football/teams/auckland-city-auckland/team",
       "review_method": "manual_external_source_verification",
       "review_reason": "Fergus Gillion: Sorare Auckland City NZ midfielder aged 21 with full-name profile, DOB 2005-01-19 independently documented"
@@ -3219,7 +3219,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Fin Conchie, same full birth date 2003-08-10, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/fin-ngahina-roa-conchie/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -3540,7 +3540,7 @@
       "sorare_club": "West Bromwich Albion FC",
       "review_reason": "Sorare candidate American defender born 2001; NZ record is former forward without that birth",
       "review_source": "https://www.wba.co.uk/player/487",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "rejected_candidate_slug": "george-campbell"
     },
@@ -3693,7 +3693,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Gianni Stensness, same full birth date 1999-02-07, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/gianni-stensness/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -4445,7 +4445,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "2004-03-25",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "review_source": "https://sorare.com/football/teams/wellington-phoenix-wellington/team",
       "review_reason": "Sorare Wellington Phoenix roster names NZ defender Isaac Hughes; linked profile is Isaac Robert Hughes; DOB corrected from 2004-03-24 to 2004-03-25 using FBref and Transfermarkt"
@@ -4659,7 +4659,7 @@
       "sorare_birth_date": "1990-06-26",
       "sorare_club": null,
       "verified_birth_date": "1990-06-26",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/fr/football/players/jake-gleeson/history",
       "review_method": "manual_external_source_verification",
       "review_reason": "Jake Gleeson: Sorare DOB 1990-06-26 and New Zealand international, historical Portland Timbers career matches Wikidata"
@@ -4852,7 +4852,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "2004-08-14",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/nl/football/teams/cavalry/team",
       "review_method": "manual_external_source_verification",
       "review_reason": "Jay Herdman: Sorare Cavalry NZ forward aged 21 with profile link Jay Joshua Herdman; DOB 2004-08-14 verified in independent player record"
@@ -4976,7 +4976,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "2007-03-07",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/football/teams/auckland-city-auckland/team",
       "review_method": "manual_external_source_verification",
       "review_reason": "Jeremy Foo: Sorare Auckland City NZ midfielder aged 19; DOB 2007-03-07 matches independent player reference"
@@ -5270,7 +5270,7 @@
       "sorare_club": "Viking FK",
       "review_reason": "Full name and DOB match; Viking career and Brondby tenure documented",
       "review_source": "https://sorare.com/football/players/joe-bell/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -5733,7 +5733,7 @@
       "sorare_club": "IF Elfsborg",
       "review_reason": "Sorare candidate Danish U20 midfielder born 2005; NZ player is historical international in 1967",
       "review_source": "https://sorare.com/football/players/julius-beck/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "rejected_candidate_slug": "julius-beck"
     },
@@ -5784,7 +5784,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q4950059",
@@ -5793,7 +5794,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q27855517",
@@ -5862,7 +5864,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q42682209",
@@ -5924,7 +5927,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Kees Sims, same full birth date 2003-03-27, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/kees-sims/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -6004,7 +6007,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q60826258",
@@ -6053,7 +6057,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q1178891",
@@ -6082,7 +6087,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6387610",
@@ -6191,7 +6197,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6396419",
@@ -6250,7 +6257,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q23004690",
@@ -6282,7 +6290,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Konstantinos Barbarouses, same full birth date 1990-02-19, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/kosta-barbarouses/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -6312,7 +6320,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6449923",
@@ -6683,7 +6692,7 @@
       "review_reason": "Sorare displays Logan Rogerson, DOB and Auckland / NZ team match; slug adds middle name",
       "review_source": "https://sorare.com/football/players/logan-tipene-rogerson/history",
       "review_method": "manual_external_source_verification",
-      "reviewed_at": "2026-11-30"
+      "reviewed_at": "2026-12-07"
     },
     {
       "player_id": "wd:Q6681238",
@@ -6774,7 +6783,7 @@
       "sorare_birth_date": "2005-03-18",
       "sorare_club": null,
       "verified_birth_date": "2005-03-18",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "review_source": "https://sorare.com/football/players/lukas-eric-kelly-heald",
       "review_reason": "Sorare profile shows DOB 2005-03-18, NZ nationality and Wellington Phoenix; exact identity match"
@@ -6799,7 +6808,7 @@
       "sorare_club": "Portsmouth FC",
       "review_reason": "NZ career and full name align; independent NZ timeline confirms 2008-06-06, correcting Wikidata 2008-06-08",
       "review_source": "https://www.friendsoffootballnz.com/2025/02/24/feature-luke-brooke-smiths-journey-from-juniors-to-phoenix-record-breaker/",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -7012,7 +7021,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Marco Rojas, same full birth date 1991-11-05, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/fr/football/players/marco-rojas/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -7112,7 +7121,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q1383143",
@@ -7161,7 +7171,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q938512",
@@ -7170,7 +7181,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q314742",
@@ -7308,7 +7320,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q139971019",
@@ -7319,7 +7332,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "2006-02-19",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/football/teams/auckland-city-auckland/team",
       "review_method": "manual_external_source_verification",
       "review_reason": "Matthew Foord: Sorare Auckland City NZ goalkeeper aged 20 with linked Matthew George Foord profile, DOB 2006-02-19 confirmed by Auckland City FC"
@@ -7334,7 +7347,7 @@
       "sorare_club": "Peterborough United FC",
       "review_reason": "Full name and DOB match; Sorare career includes NAC Breda then Peterborough",
       "review_source": "https://sorare.com/football/players/matthew-garbett/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -7366,7 +7379,7 @@
       "sorare_birth_date": "2004-05-09",
       "sorare_club": null,
       "verified_birth_date": "2004-05-09",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "review_source": "https://sorare.com/football/players/matthew-benjamin-sheridan/history",
       "review_reason": "Sorare profile DOB 2004-05-09 and NZ U23/Wellington Phoenix matches Matthew Sheridan"
@@ -7410,7 +7423,7 @@
       "sorare_birth_date": "1993-08-12",
       "sorare_club": null,
       "verified_birth_date": "1993-08-12",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "review_source": "https://sorare.com/football/players/maxime-teremoana-crocombe/history",
       "review_reason": "Sorare Maxime Crocombe DOB 1993-08-12, NZ national team goalkeeper and Millwall club, matches Wikidata Q6794678"
@@ -7435,7 +7448,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Max Mata, same full birth date 2000-07-10, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/max-mata/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -7578,7 +7591,7 @@
       "sorare_club": "Minnesota United",
       "review_reason": "Full name DOB and Minnesota United club all align",
       "review_source": "https://sorare.com/football/players/michael-boxall/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -7588,7 +7601,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6138004",
@@ -7617,7 +7631,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q311569",
@@ -7626,7 +7641,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q20014478",
@@ -7655,7 +7671,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6832679",
@@ -7684,7 +7701,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6833174",
@@ -7723,7 +7741,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q2003854",
@@ -7841,7 +7860,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6848821",
@@ -7880,7 +7900,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q107451847",
@@ -8011,7 +8032,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Nathan Garrow, full DOB 2004-11-29, same NZ player and career",
       "review_source": "https://sorare.com/football/players/nathan-garrow/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -8021,7 +8042,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q131550294",
@@ -8252,7 +8274,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "1992-02-24",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_source": "https://sorare.com/football/players/nikko-boxall",
       "review_method": "manual_external_source_verification",
       "review_reason": "Nikko Boxall: Sorare NZ defender aged 34 at Auckland City, DOB 1992-02-24 independently confirmed by club-career player reference"
@@ -8268,7 +8290,7 @@
       "review_reason": "Exact name and DOB; Sorare lists NZ national team and Padova",
       "review_source": "https://sorare.com/football/players/niko-kirwan/history",
       "review_method": "manual_external_source_verification",
-      "reviewed_at": "2026-11-30"
+      "reviewed_at": "2026-12-07"
     },
     {
       "player_id": "wd:Q130757864",
@@ -8277,7 +8299,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q20993947",
@@ -8289,7 +8312,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Noah Billingsley, full DOB 1997-08-06, same NZ player and career",
       "review_source": "https://sorare.com/football/players/noah-billingsley/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -8422,7 +8445,7 @@
       "sorare_club": "Ayr United FC",
       "review_reason": "Sorare candidate Scottish born 2006; NZ Oliver Whyte born 2000 is a different player",
       "review_source": "https://www.motherwellfc.co.uk/player/olly-whyte/",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "rejected_candidate_slug": "olly-whyte"
     },
@@ -8463,7 +8486,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q139947933",
@@ -8505,7 +8529,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Oskar van Hattum, full DOB 2002-04-14, same NZ player and career",
       "review_source": "https://sorare.com/football/players/oskar-van-hattum/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -8645,7 +8669,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7151095",
@@ -8664,7 +8689,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7152738",
@@ -8703,7 +8729,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q137642298",
@@ -8712,7 +8739,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q2778136",
@@ -8831,7 +8859,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7177694",
@@ -8870,7 +8899,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7182266",
@@ -9039,7 +9069,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7298133",
@@ -9218,7 +9249,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q131553904",
@@ -9237,7 +9269,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7312991",
@@ -9296,7 +9329,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7327940",
@@ -9355,7 +9389,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q107198570",
@@ -9364,7 +9399,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7345802",
@@ -9573,7 +9609,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q2061619",
@@ -9612,7 +9649,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7372706",
@@ -9631,7 +9669,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q124452098",
@@ -9670,7 +9709,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q16166331",
@@ -9703,7 +9743,7 @@
       "review_reason": "Exact name and DOB; NZ and Auckland City / Sligo Rovers career agree",
       "review_source": "https://sorare.com/football/players/ryan-de-vries/history",
       "review_method": "manual_external_source_verification",
-      "reviewed_at": "2026-11-30"
+      "reviewed_at": "2026-12-07"
     },
     {
       "player_id": "wd:Q208557",
@@ -9731,7 +9771,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7396652",
@@ -9770,7 +9811,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q3946342",
@@ -9785,11 +9827,11 @@
     {
       "player_id": "wd:Q54612900",
       "name": "Sam Mason-Smith",
-      "status": "needs_review",
-      "sorare_slug": "sam-smith-1998-03-08",
-      "sorare_name": "Samuel Smith",
-      "sorare_birth_date": "1998-03-08",
-      "sorare_club": "Wrexham FC",
+      "status": "not_found",
+      "sorare_slug": null,
+      "sorare_name": null,
+      "sorare_birth_date": null,
+      "sorare_club": null,
       "lookup_version": "name-variants-v3"
     },
     {
@@ -9812,7 +9854,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Sam Sutton, same full birth date 2001-12-10, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/football/players/sam-sutton/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -9852,7 +9894,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7417230",
@@ -9921,7 +9964,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q28800473",
@@ -10019,7 +10063,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7488254",
@@ -10098,7 +10143,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q381154",
@@ -10127,7 +10173,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q97762458",
@@ -10216,7 +10263,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q2719663",
@@ -10268,7 +10316,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Stipe Ukich, same full birth date 2007-01-03, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/fr/football/players/stipe-josip-ukich/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -10281,7 +10329,7 @@
       "sorare_club": null,
       "review_reason": "Verified Sorare history: Storm Roux, same full birth date 1993-01-13, documented New Zealand player career; source profile name differs or was missed by fuzzy search",
       "review_source": "https://sorare.com/es/football/players/storm-roux/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -10301,7 +10349,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q20994123",
@@ -10330,7 +10379,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7659686",
@@ -10349,7 +10399,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q130789578",
@@ -10358,7 +10409,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q6138445",
@@ -10527,7 +10579,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q105722145",
@@ -10576,7 +10629,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q18632022",
@@ -10585,7 +10639,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q97750616",
@@ -10636,7 +10691,7 @@
       "sorare_birth_date": "1994-01-10",
       "sorare_club": null,
       "verified_birth_date": "1994-01-10",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "review_source": "https://sorare.com/football/players/tim-payne/history",
       "review_reason": "Sorare Timothy Payne full history DOB 1994-01-10 and NZ national team / Wellington Phoenix career match NZ Tim Payne"
@@ -10648,7 +10703,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q7804335",
@@ -10819,7 +10875,7 @@
       "sorare_birth_date": null,
       "sorare_club": null,
       "verified_birth_date": "1990-03-31",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification",
       "review_source": "https://sorare.com/football/countries/nz/team",
       "review_reason": "NZ Thomas / Tommy Smith; Sorare NZ national team defender aged 36 and player slug identifies 1990-03-31, consistent with Wikidata"
@@ -11001,7 +11057,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q121353909",
@@ -11022,7 +11079,7 @@
       "sorare_club": "Los Angeles FC",
       "review_reason": "Full name and DOB match; Sorare career lists NZ and US national teams",
       "review_source": "https://sorare.com/football/players/tyler-boyd/history",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-07",
       "review_method": "manual_external_source_verification"
     },
     {
@@ -11242,7 +11299,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     },
     {
       "player_id": "wd:Q150289",
@@ -11351,7 +11409,8 @@
       "sorare_slug": null,
       "sorare_name": null,
       "sorare_birth_date": null,
-      "sorare_club": null
+      "sorare_club": null,
+      "lookup_version": "name-variants-v3"
     }
   ]
 }
